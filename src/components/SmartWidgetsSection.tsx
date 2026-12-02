@@ -137,7 +137,7 @@ export function SmartWidgetsSection() {
 
             <div className="lg:col-span-6">
               <RaynaMediaFrame
-                imageName="img3.png"
+                imageName="img3.webp"
                 alt="نمایش ویجت‌های اطلاعاتی ساعت، آب‌وهوا، اوقات شرعی و نرخ ارز روی نمایشگر راینا"
                 caption="ویجت‌های شفاف اطلاعات روزمره روی میز کار"
                 chapterCode="۰۳ · WIDGETS"
@@ -216,7 +216,7 @@ export function SmartWidgetsSection() {
 
               <div className="mt-8">
                 <RaynaMediaFrame
-                  imageName="img4.png"
+                  imageName="img4.webp"
                   alt="استفاده از تایمر پومودورو و یادآور تقویم راینا روی میز کار"
                   caption="تمرکز بدون حواس‌پرتی گوشی موبایل"
                   chapterCode="۰۴ · FOCUS"
@@ -451,7 +451,7 @@ export function SmartWidgetsSection() {
 
             <div className="flex flex-col justify-between gap-6 lg:col-span-5">
               <RaynaMediaFrame
-                imageName="img5.png"
+                imageName="img5.webp"
                 alt="نمایش اعلان‌های موبایل، پیام‌های سازمانی و ویجت سفارشی API روی راینا"
                 caption="اعلان‌های فوری و ویجت اختصاصی API"
                 chapterCode="۰۵ · API & ALERTS"

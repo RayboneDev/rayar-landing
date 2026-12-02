@@ -85,7 +85,7 @@ export function EnterpriseAndOrderSection() {
 
             <div className="lg:col-span-5">
               <RaynaMediaFrame
-                imageName="img8.png"
+                imageName="img8.webp"
                 alt="کاربرد گجت هوشمند رومیزی راینا در محیط‌های تجاری، پذیرش و میز مدیران"
                 caption="راهکار اختصاصی برای پذیرش، نمایشگاه و تیم‌های سازمانی"
                 chapterCode="۰۸ · ENTERPRISE"

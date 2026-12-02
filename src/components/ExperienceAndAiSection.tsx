@@ -47,7 +47,7 @@ export function ExperienceAndAiSection() {
 
               <div className="mt-8">
                 <RaynaMediaFrame
-                  imageName="img6.png"
+                  imageName="img6.webp"
                   alt="شخصیت دیجیتال متحرک، دستیار ریلکسینگ و کنترل خانه هوشمند روی راینا"
                   caption="حس زنده، مراقبت روزمره و آرامش روی میز"
                   chapterCode="۰۶ · COMPANION"
@@ -152,7 +152,7 @@ export function ExperienceAndAiSection() {
 
             <div className="lg:col-span-5">
               <RaynaMediaFrame
-                imageName="img7.png"
+                imageName="img7.webp"
                 alt="نسخه پیشرفته ۴ اینچی راینا مجهز به هوش مصنوعی، میکروفون و بلندگوی اختصاصی"
                 caption="نسخه ۴ اینچی با میکروفون، بلندگو و هوش مصنوعی"
                 chapterCode="۰۷ · 4-INCH AI"

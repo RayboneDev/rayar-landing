@@ -88,7 +88,7 @@ export function HeroAndFamily({ theme, onToggleTheme }: HeroAndFamilyProps) {
             <div className="flex flex-col lg:col-span-6">
               <div className="h-full">
                 <RaynaMediaFrame
-                  imageName="img1.png"
+                  imageName="img1.webp"
                   alt="خانواده محصولات هوشمند رومیزی راینا با طراحی مینیمال در سه اندازه ۲.۴، ۲.۸ و ۴ اینچی"
                   caption="نمای اصلی خانواده محصولات هوشمند راینا"
                   chapterCode="۰۱ · RAYNA"
@@ -132,7 +132,7 @@ export function HeroAndFamily({ theme, onToggleTheme }: HeroAndFamilyProps) {
 
             <div className="lg:col-span-5">
               <RaynaMediaFrame
-                imageName="img2.png"
+                imageName="img2.webp"
                 alt="مقایسه سه اندازه نمایشگر خانواده راینا در محیط میز کار"
                 caption="سه اندازه نمایشگر متناسب با فضای میز شما"
                 chapterCode="۰۲ · MODELS"

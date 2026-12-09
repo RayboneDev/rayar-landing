@@ -18,7 +18,7 @@ export function CustomizationSection({ onOrderClick }: CustomizationSectionProps
             <div className="overflow-hidden rounded-2xl border border-[#D4A857]/18 bg-[#0C241B]">
               <div className="aspect-[4/3] w-full">
                 <RaynaImage
-                  src={RAYNA_IMAGES.img5}
+                  src={RAYNA_IMAGES.img10}
                   alt="کارمندی که پیام تبریک تولد را روی نمایشگر راینا دریافت کرده و لوگوی سازمان روی بدنه چوبی قابل مشاهده است"
                   fallbackLabel="پیام اختصاصی و حک لوگوی سازمان"
                   className="h-full w-full object-cover"

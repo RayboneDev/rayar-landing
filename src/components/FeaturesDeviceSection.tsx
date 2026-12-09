@@ -112,7 +112,7 @@ export function FeaturesDeviceSection() {
               <div className="rayna-wood-frame relative rounded-[24px] p-4 sm:p-5">
                 {/* Inner recessed matte black screen bezel */}
                 <div className="relative overflow-hidden rounded-[14px] border-2 border-[#3C2814]/80 bg-[#050C09] shadow-inner">
-                  <div className="relative aspect-[16/10] w-full overflow-hidden">
+                  <div className="relative aspect-[4/3] w-full overflow-hidden">
                     <AnimatePresence initial={false} mode="popLayout">
                       <motion.div
                         key={currentSlide.id}

@@ -63,13 +63,13 @@ export const HERO_SLIDES: ImageSlide[] = [
     id: 'hero-1',
     src: RAYNA_IMAGES.img6,
     alt: 'تعامل لمسی با نمایشگر گجت رومیزی چوبی راینا با نمودار قیمت رمزارز',
-    title: 'قیمت و نمودار زنده رمزارزها',
+    title: 'میکروفون و شارژ با تایپ سی',
   },
   {
     id: 'hero-2',
     src: RAYNA_IMAGES.img7,
     alt: 'گجت رومیزی راینا روی میز کار همراه با نمایش ساعت و وضعیت آب و هوا',
-    title: 'ساعت و وضعیت آب‌وهوا روی میز کار',
+    title: 'وضعیت آب‌وهوا روی میز کار',
   },
   {
     id: 'hero-3',
@@ -80,8 +80,8 @@ export const HERO_SLIDES: ImageSlide[] = [
   {
     id: 'hero-4',
     src: RAYNA_IMAGES.img9,
-    alt: 'نورپردازی گرم چراغ خواب و ساعت کلاسیک گجت رومیزی راینا',
-    title: 'چراغ خواب گرم و ساعت رومیزی',
+    alt: 'سرگرمی',
+    title: 'سرگرمی',
   },
 ];
 
@@ -89,20 +89,20 @@ export const DEVICE_SCREEN_SLIDES: ImageSlide[] = [
   {
     id: 'screen-crypto',
     src: RAYNA_IMAGES.img1,
-    alt: 'صفحه ساعت و آب و هوا',
-    title: 'ساعت و وضعیت آب و هوا',
+    alt: 'صفحه آب و هوا',
+    title: 'صفحه آب و هوا',
   },
   {
     id: 'screen-gold',
     src: RAYNA_IMAGES.img2,
     alt: 'صفحه قیمت لحظه‌ای طلا و سکه روی نمایشگر لمسی راینا',
-    title: 'قیمت لحظه‌ای ارز دیجیتال',
+    title: 'صفحه ارز دیجیتال',
   },
   {
     id: 'screen-game',
     src: RAYNA_IMAGES.img5,
     alt: 'بازی',
-    title: 'سرگرمی',
+    title: 'صفحه سرگرمی',
   }
 ];
 

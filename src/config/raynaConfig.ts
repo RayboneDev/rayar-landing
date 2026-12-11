@@ -99,12 +99,6 @@ export const DEVICE_SCREEN_SLIDES: ImageSlide[] = [
     title: 'قیمت لحظه‌ای ارز دیجیتال',
   },
   {
-    id: 'screen-gold',
-    src: RAYNA_IMAGES.img4,
-    alt: 'قیمت طلا',
-    title: 'وضعیت قیمت طلا',
-  },
-  {
     id: 'screen-game',
     src: RAYNA_IMAGES.img5,
     alt: 'بازی',

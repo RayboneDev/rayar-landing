@@ -147,14 +147,14 @@ export function OrderContactPage({
   };
 
   return (
-    <main className="min-h-[calc(100vh-4rem)] bg-[#071912] py-12 sm:py-16 lg:py-20">
+    <main className="min-h-[calc(100vh-4rem)] bg-[#0E2038] py-12 sm:py-16 lg:py-20">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         {/* Back navigation */}
         <div className="mb-8 flex items-center justify-between">
           <button
             type="button"
             onClick={onBackToLanding}
-            className="cursor-pointer inline-flex items-center gap-2 text-sm font-medium text-[#AFC4B9] transition-colors hover:text-[#D4A857] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A857] rounded-sm"
+            className="cursor-pointer inline-flex items-center gap-2 text-sm font-medium text-[#B4C5DC] transition-colors hover:text-[#F58634] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F58634] rounded-sm"
           >
             <ArrowRight className="h-4 w-4" />
             <span>بازگشت به صفحه اصلی</span>
@@ -162,10 +162,10 @@ export function OrderContactPage({
         </div>
 
         <div className="text-right">
-          <h1 className="text-[clamp(1.85rem,3.4vw,2.85rem)] font-extrabold leading-[1.3] text-[#F5EFE4]">
+          <h1 className="text-[clamp(1.85rem,3.4vw,2.85rem)] font-extrabold leading-[1.3] text-[#F4F7FB]">
             تماس با ما و ثبت سفارش سازمانی
           </h1>
-          <p className="mt-3 max-w-2xl text-base leading-relaxed text-[#AFC4B9]">
+          <p className="mt-3 max-w-2xl text-base leading-relaxed text-[#B4C5DC]">
             مشخصات سفارش یا درخواست خود را ثبت کنید تا خلاصه درخواست آماده ارسال
             مستقیم از طریق واتساپ یا ایمیل به کارشناسان فروش سازمانی راینا شود.
           </p>
@@ -174,12 +174,12 @@ export function OrderContactPage({
         <div className="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-10">
           {/* Right Column: Interactive Form or Confirmation Summary */}
           <div className="lg:col-span-7">
-            <div className="rounded-2xl border border-[#D4A857]/18 bg-[#0C241B] p-6 sm:p-8">
+            <div className="rounded-2xl border border-[#B4C5DC]/18 bg-[#142B4A] p-6 sm:p-8">
               {/* Request Type Segmented Control */}
               <div
                 role="tablist"
                 aria-label="نوع درخواست"
-                className="grid grid-cols-1 gap-2 rounded-xl bg-[#071912] p-1.5 sm:grid-cols-3"
+                className="grid grid-cols-1 gap-2 rounded-xl bg-[#0E2038] p-1.5 sm:grid-cols-3"
               >
                 {(['order', 'consultation', 'catalog'] as OrderRequestType[]).map(
                   (type) => {
@@ -196,8 +196,8 @@ export function OrderContactPage({
                         }}
                         className={`cursor-pointer whitespace-nowrap rounded-lg px-3 py-2.5 text-sm font-semibold transition-colors duration-200 ${
                           active
-                            ? 'bg-[#D4A857] text-[#07150F]'
-                            : 'text-[#AFC4B9] hover:text-[#F5EFE4]'
+                            ? 'bg-[#F58634] text-[#0A1729]'
+                            : 'text-[#B4C5DC] hover:text-[#F4F7FB]'
                         }`}
                       >
                         {REQUEST_LABELS[type]}
@@ -213,7 +213,7 @@ export function OrderContactPage({
                     <div>
                       <label
                         htmlFor="org-name"
-                        className="block text-sm font-medium text-[#F5EFE4]"
+                        className="block text-sm font-medium text-[#F4F7FB]"
                       >
                         نام سازمان یا شرکت
                       </label>
@@ -228,10 +228,10 @@ export function OrderContactPage({
                           }
                         }}
                         placeholder="مثلاً گروه فناوری پارس"
-                        className="mt-2 w-full rounded-lg border border-[#D4A857]/22 bg-[#071912] px-4 py-3 text-sm text-[#F5EFE4] placeholder:text-[#AFC4B9]/45 focus:border-[#D4A857] focus:outline-none focus:ring-2 focus:ring-[#D4A857]/30"
+                        className="mt-2 w-full rounded-lg border border-[#B4C5DC]/24 bg-[#0E2038] px-4 py-3 text-sm text-[#F4F7FB] placeholder:text-[#B4C5DC]/45 focus:border-[#F58634] focus:outline-none focus:ring-2 focus:ring-[#F58634]/30"
                       />
                       {errors.organization && (
-                        <p className="mt-1.5 text-xs text-[#F4B4A0]">
+                        <p className="mt-1.5 text-xs text-[#FFB399]">
                           {errors.organization}
                         </p>
                       )}
@@ -240,7 +240,7 @@ export function OrderContactPage({
                     <div>
                       <label
                         htmlFor="full-name"
-                        className="block text-sm font-medium text-[#F5EFE4]"
+                        className="block text-sm font-medium text-[#F4F7FB]"
                       >
                         نام و نام خانوادگی
                       </label>
@@ -255,10 +255,10 @@ export function OrderContactPage({
                           }
                         }}
                         placeholder="مثلاً سارا احمدی"
-                        className="mt-2 w-full rounded-lg border border-[#D4A857]/22 bg-[#071912] px-4 py-3 text-sm text-[#F5EFE4] placeholder:text-[#AFC4B9]/45 focus:border-[#D4A857] focus:outline-none focus:ring-2 focus:ring-[#D4A857]/30"
+                        className="mt-2 w-full rounded-lg border border-[#B4C5DC]/24 bg-[#0E2038] px-4 py-3 text-sm text-[#F4F7FB] placeholder:text-[#B4C5DC]/45 focus:border-[#F58634] focus:outline-none focus:ring-2 focus:ring-[#F58634]/30"
                       />
                       {errors.fullName && (
-                        <p className="mt-1.5 text-xs text-[#F4B4A0]">
+                        <p className="mt-1.5 text-xs text-[#FFB399]">
                           {errors.fullName}
                         </p>
                       )}
@@ -269,7 +269,7 @@ export function OrderContactPage({
                     <div>
                       <label
                         htmlFor="phone-input"
-                        className="block text-sm font-medium text-[#F5EFE4]"
+                        className="block text-sm font-medium text-[#F4F7FB]"
                       >
                         شماره تماس
                       </label>
@@ -285,17 +285,17 @@ export function OrderContactPage({
                           }
                         }}
                         placeholder="09123456789"
-                        className="mt-2 w-full rounded-lg border border-[#D4A857]/22 bg-[#071912] px-4 py-3 text-left text-sm tabular-nums text-[#F5EFE4] placeholder:text-[#AFC4B9]/45 focus:border-[#D4A857] focus:outline-none focus:ring-2 focus:ring-[#D4A857]/30"
+                        className="mt-2 w-full rounded-lg border border-[#B4C5DC]/24 bg-[#0E2038] px-4 py-3 text-left text-sm tabular-nums text-[#F4F7FB] placeholder:text-[#B4C5DC]/45 focus:border-[#F58634] focus:outline-none focus:ring-2 focus:ring-[#F58634]/30"
                       />
                       {errors.phone && (
-                        <p className="mt-1.5 text-xs text-[#F4B4A0]">{errors.phone}</p>
+                        <p className="mt-1.5 text-xs text-[#FFB399]">{errors.phone}</p>
                       )}
                     </div>
 
                     <div>
                       <label
                         htmlFor="email-input"
-                        className="block text-sm font-medium text-[#F5EFE4]"
+                        className="block text-sm font-medium text-[#F4F7FB]"
                       >
                         ایمیل سازمانی (اختیاری)
                       </label>
@@ -311,18 +311,18 @@ export function OrderContactPage({
                           }
                         }}
                         placeholder="name@company.ir"
-                        className="mt-2 w-full rounded-lg border border-[#D4A857]/22 bg-[#071912] px-4 py-3 text-left text-sm text-[#F5EFE4] placeholder:text-[#AFC4B9]/45 focus:border-[#D4A857] focus:outline-none focus:ring-2 focus:ring-[#D4A857]/30"
+                        className="mt-2 w-full rounded-lg border border-[#B4C5DC]/24 bg-[#0E2038] px-4 py-3 text-left text-sm text-[#F4F7FB] placeholder:text-[#B4C5DC]/45 focus:border-[#F58634] focus:outline-none focus:ring-2 focus:ring-[#F58634]/30"
                       />
                       {errors.email && (
-                        <p className="mt-1.5 text-xs text-[#F4B4A0]">{errors.email}</p>
+                        <p className="mt-1.5 text-xs text-[#FFB399]">{errors.email}</p>
                       )}
                     </div>
                   </div>
 
                   {/* Product configuration selectors */}
-                  <div className="grid grid-cols-1 gap-5 border-t border-[#D4A857]/12 pt-5 sm:grid-cols-2">
+                  <div className="grid grid-cols-1 gap-5 border-t border-[#B4C5DC]/14 pt-5 sm:grid-cols-2">
                     <div>
-                      <span className="block text-sm font-medium text-[#F5EFE4]">
+                      <span className="block text-sm font-medium text-[#F4F7FB]">
                         مدل موردنظر
                       </span>
                       <div className="mt-2 flex flex-wrap gap-2">
@@ -333,8 +333,8 @@ export function OrderContactPage({
                             onClick={() => onUpdateDraft({ model })}
                             className={`cursor-pointer whitespace-nowrap rounded-lg px-3 py-2 text-xs font-semibold transition-colors ${
                               draft.model === model
-                                ? 'bg-[#D4A857] text-[#07150F]'
-                                : 'border border-[#D4A857]/20 bg-[#112E23] text-[#F5EFE4] hover:border-[#D4A857]/60'
+                                ? 'bg-[#F58634] text-[#0A1729]'
+                                : 'border border-[#B4C5DC]/22 bg-[#19365C] text-[#F4F7FB] hover:border-[#F58634]/70'
                             }`}
                           >
                             {model}
@@ -346,7 +346,7 @@ export function OrderContactPage({
                     <div>
                       <label
                         htmlFor="quantity-select"
-                        className="block text-sm font-medium text-[#F5EFE4]"
+                        className="block text-sm font-medium text-[#F4F7FB]"
                       >
                         تعداد تقریبی سفارش
                       </label>
@@ -354,10 +354,10 @@ export function OrderContactPage({
                         id="quantity-select"
                         value={quantity}
                         onChange={(e) => setQuantity(e.target.value)}
-                        className="mt-2 w-full rounded-lg border border-[#D4A857]/22 bg-[#071912] px-4 py-2.5 text-sm text-[#F5EFE4] focus:border-[#D4A857] focus:outline-none focus:ring-2 focus:ring-[#D4A857]/30"
+                        className="mt-2 w-full rounded-lg border border-[#B4C5DC]/24 bg-[#0E2038] px-4 py-2.5 text-sm text-[#F4F7FB] focus:border-[#F58634] focus:outline-none focus:ring-2 focus:ring-[#F58634]/30"
                       >
                         {QUANTITY_OPTIONS.map((opt) => (
-                          <option key={opt} value={opt} className="bg-[#071912]">
+                          <option key={opt} value={opt} className="bg-[#0E2038]">
                             {opt}
                           </option>
                         ))}
@@ -367,7 +367,7 @@ export function OrderContactPage({
 
                   <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
                     <div>
-                      <span className="block text-sm font-medium text-[#F5EFE4]">
+                      <span className="block text-sm font-medium text-[#F4F7FB]">
                         جنس بدنه
                       </span>
                       <div className="mt-2 grid grid-cols-2 gap-2">
@@ -378,8 +378,8 @@ export function OrderContactPage({
                             onClick={() => onUpdateDraft({ bodyMaterial: mat })}
                             className={`cursor-pointer whitespace-nowrap rounded-lg px-3 py-2 text-sm font-semibold transition-colors ${
                               draft.bodyMaterial === mat
-                                ? 'bg-[#D4A857] text-[#07150F]'
-                                : 'border border-[#D4A857]/20 bg-[#112E23] text-[#F5EFE4] hover:border-[#D4A857]/60'
+                                ? 'bg-[#F58634] text-[#0A1729]'
+                                : 'border border-[#B4C5DC]/22 bg-[#19365C] text-[#F4F7FB] hover:border-[#F58634]/70'
                             }`}
                           >
                             بدنه {mat}
@@ -389,7 +389,7 @@ export function OrderContactPage({
                     </div>
 
                     <div>
-                      <span className="block text-sm font-medium text-[#F5EFE4]">
+                      <span className="block text-sm font-medium text-[#F4F7FB]">
                         ابعاد دستگاه
                       </span>
                       <div className="mt-2 grid grid-cols-2 gap-2">
@@ -400,8 +400,8 @@ export function OrderContactPage({
                             onClick={() => onUpdateDraft({ size: sz })}
                             className={`cursor-pointer whitespace-nowrap rounded-lg px-3 py-2 text-sm font-semibold transition-colors ${
                               draft.size === sz
-                                ? 'bg-[#D4A857] text-[#07150F]'
-                                : 'border border-[#D4A857]/20 bg-[#112E23] text-[#F5EFE4] hover:border-[#D4A857]/60'
+                                ? 'bg-[#F58634] text-[#0A1729]'
+                                : 'border border-[#B4C5DC]/22 bg-[#19365C] text-[#F4F7FB] hover:border-[#F58634]/70'
                             }`}
                           >
                             ابعاد {sz}
@@ -414,7 +414,7 @@ export function OrderContactPage({
                   <div>
                     <label
                       htmlFor="notes-input"
-                      className="block text-sm font-medium text-[#F5EFE4]"
+                      className="block text-sm font-medium text-[#F4F7FB]"
                     >
                       توضیحات، پیام اختصاصی یا زمان تحویل مدنظر (اختیاری)
                     </label>
@@ -424,32 +424,32 @@ export function OrderContactPage({
                       value={notes}
                       onChange={(e) => setNotes(e.target.value)}
                       placeholder="مثلاً نیاز به حک لوگوی سازمان روی بدنه چوبی و تحویل تا پایان ماه..."
-                      className="mt-2 w-full rounded-lg border border-[#D4A857]/22 bg-[#071912] px-4 py-3 text-sm text-[#F5EFE4] placeholder:text-[#AFC4B9]/45 focus:border-[#D4A857] focus:outline-none focus:ring-2 focus:ring-[#D4A857]/30"
+                      className="mt-2 w-full rounded-lg border border-[#B4C5DC]/24 bg-[#0E2038] px-4 py-3 text-sm text-[#F4F7FB] placeholder:text-[#B4C5DC]/45 focus:border-[#F58634] focus:outline-none focus:ring-2 focus:ring-[#F58634]/30"
                     />
                   </div>
 
                   <button
                     type="submit"
-                    className="cursor-pointer w-full rounded-lg bg-[#D4A857] px-6 py-3.5 text-base font-bold text-[#07150F] shadow-lg shadow-black/25 transition-colors duration-200 hover:bg-[#E2BA6F] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5EFE4] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0C241B]"
+                    className="cursor-pointer w-full rounded-lg bg-[#F58634] px-6 py-3.5 text-base font-bold text-[#0A1729] shadow-lg shadow-black/25 transition-colors duration-200 hover:bg-[#FF9A4D] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F4F7FB] focus-visible:ring-offset-2 focus-visible:ring-offset-[#142B4A]"
                   >
                     آماده‌سازی و ارسال {REQUEST_LABELS[draft.requestType]}
                   </button>
                 </form>
               ) : (
                 <div className="mt-7 space-y-6 text-right">
-                  <div className="rounded-xl border border-[#D4A857]/35 bg-[#112E23] p-5">
-                    <div className="flex items-center gap-2.5 text-[#D4A857]">
+                  <div className="rounded-xl border border-[#F58634]/40 bg-[#19365C] p-5">
+                    <div className="flex items-center gap-2.5 text-[#F58634]">
                       <Check className="h-5 w-5 shrink-0" />
-                      <h2 className="text-lg font-bold text-[#F5EFE4]">
+                      <h2 className="text-lg font-bold text-[#F4F7FB]">
                         درخواست شما آماده ارسال است
                       </h2>
                     </div>
-                    <p className="mt-2 text-sm leading-relaxed text-[#AFC4B9]">
+                    <p className="mt-2 text-sm leading-relaxed text-[#D0DDEF]">
                       می‌توانید متن آماده زیر را مستقیماً از طریق واتساپ یا ایمیل
                       برای کارشناسان راینا ارسال کنید.
                     </p>
 
-                    <pre className="mt-4 whitespace-pre-wrap rounded-lg border border-[#D4A857]/15 bg-[#071912] p-4 font-sans text-sm leading-7 text-[#F5EFE4]">
+                    <pre className="mt-4 whitespace-pre-wrap rounded-lg border border-[#B4C5DC]/18 bg-[#0E2038] p-4 font-sans text-sm leading-7 text-[#F4F7FB]">
                       {summaryText}
                     </pre>
                   </div>
@@ -459,7 +459,7 @@ export function OrderContactPage({
                       href={whatsappHref}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex flex-1 items-center justify-center gap-2 whitespace-nowrap rounded-lg bg-[#D4A857] px-5 py-3.5 text-sm font-bold text-[#07150F] transition-colors hover:bg-[#E2BA6F]"
+                      className="inline-flex flex-1 items-center justify-center gap-2 whitespace-nowrap rounded-lg bg-[#F58634] px-5 py-3.5 text-sm font-bold text-[#0A1729] transition-colors hover:bg-[#FF9A4D]"
                     >
                       <MessageCircle className="h-4 w-4" />
                       <span>ارسال مستقیم در واتساپ</span>
@@ -467,18 +467,18 @@ export function OrderContactPage({
 
                     <a
                       href={mailtoHref}
-                      className="inline-flex flex-1 items-center justify-center gap-2 whitespace-nowrap rounded-lg border border-[#F5EFE4]/25 bg-[#112E23] px-5 py-3.5 text-sm font-semibold text-[#F5EFE4] transition-colors hover:border-[#D4A857]/60 hover:bg-[#15382B]"
+                      className="inline-flex flex-1 items-center justify-center gap-2 whitespace-nowrap rounded-lg border border-[#F4F7FB]/25 bg-[#19365C] px-5 py-3.5 text-sm font-semibold text-[#F4F7FB] transition-colors hover:border-[#F58634]/70 hover:bg-[#20426E]"
                     >
                       <Mail className="h-4 w-4" />
                       <span>ارسال با ایمیل</span>
                     </a>
                   </div>
 
-                  <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[#D4A857]/12 pt-4">
+                  <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[#B4C5DC]/14 pt-4">
                     <button
                       type="button"
                       onClick={handleCopySummary}
-                      className="cursor-pointer inline-flex items-center gap-2 text-sm font-medium text-[#D4A857] transition-colors hover:text-[#E2BA6F]"
+                      className="cursor-pointer inline-flex items-center gap-2 text-sm font-medium text-[#F58634] transition-colors hover:text-[#FF9A4D]"
                     >
                       {copied ? (
                         <>
@@ -496,7 +496,7 @@ export function OrderContactPage({
                     <button
                       type="button"
                       onClick={() => setSubmitted(false)}
-                      className="cursor-pointer text-sm font-medium text-[#AFC4B9] transition-colors hover:text-[#F5EFE4]"
+                      className="cursor-pointer text-sm font-medium text-[#B4C5DC] transition-colors hover:text-[#F4F7FB]"
                     >
                       ویرایش اطلاعات فرم
                     </button>
@@ -508,26 +508,26 @@ export function OrderContactPage({
 
           {/* Left Column: Direct Contact Details Card */}
           <aside className="lg:col-span-5">
-            <div className="rounded-2xl border border-[#D4A857]/18 bg-[#0C241B] p-6 text-right sm:p-8">
-              <h2 className="text-xl font-bold text-[#F5EFE4]">
+            <div className="rounded-2xl border border-[#B4C5DC]/18 bg-[#142B4A] p-6 text-right sm:p-8">
+              <h2 className="text-xl font-bold text-[#F4F7FB]">
                 راه‌های ارتباط مستقیم با فروش سازمانی
               </h2>
-              <p className="mt-2.5 text-sm leading-relaxed text-[#AFC4B9]">
+              <p className="mt-2.5 text-sm leading-relaxed text-[#B4C5DC]">
                 برای استعلام قیمت بر اساس تیراژ، دریافت نمونه فیزیکی یا هماهنگی
                 حک اختصاصی لوگو، همه‌روزه پاسخ‌گوی شما هستیم.
               </p>
 
-              <dl className="mt-7 space-y-5 divide-y divide-[#D4A857]/12 text-sm">
+              <dl className="mt-7 space-y-5 divide-y divide-[#B4C5DC]/14 text-sm">
                 <div className="flex items-start justify-between gap-4 pt-1">
-                  <dt className="flex items-center gap-2 text-[#AFC4B9]">
-                    <Phone className="h-4 w-4 text-[#D4A857]" />
+                  <dt className="flex items-center gap-2 text-[#B4C5DC]">
+                    <Phone className="h-4 w-4 text-[#F58634]" />
                     <span>تلفن دفتر فروش</span>
                   </dt>
                   <dd>
                     <a
                       href={RAYNA_CONTACT.phoneHref}
                       dir="ltr"
-                      className="font-semibold tabular-nums text-[#F5EFE4] transition-colors hover:text-[#D4A857]"
+                      className="font-semibold tabular-nums text-[#F4F7FB] transition-colors hover:text-[#F58634]"
                     >
                       {RAYNA_CONTACT.phoneDisplay}
                     </a>
@@ -535,8 +535,8 @@ export function OrderContactPage({
                 </div>
 
                 <div className="flex items-start justify-between gap-4 pt-5">
-                  <dt className="flex items-center gap-2 text-[#AFC4B9]">
-                    <MessageCircle className="h-4 w-4 text-[#D4A857]" />
+                  <dt className="flex items-center gap-2 text-[#B4C5DC]">
+                    <MessageCircle className="h-4 w-4 text-[#F58634]" />
                     <span>واتساپ سازمانی</span>
                   </dt>
                   <dd>
@@ -545,7 +545,7 @@ export function OrderContactPage({
                       target="_blank"
                       rel="noopener noreferrer"
                       dir="ltr"
-                      className="font-semibold tabular-nums text-[#F5EFE4] transition-colors hover:text-[#D4A857]"
+                      className="font-semibold tabular-nums text-[#F4F7FB] transition-colors hover:text-[#F58634]"
                     >
                       {RAYNA_CONTACT.mobileDisplay}
                     </a>
@@ -553,15 +553,15 @@ export function OrderContactPage({
                 </div>
 
                 <div className="flex items-start justify-between gap-4 pt-5">
-                  <dt className="flex items-center gap-2 text-[#AFC4B9]">
-                    <Mail className="h-4 w-4 text-[#D4A857]" />
+                  <dt className="flex items-center gap-2 text-[#B4C5DC]">
+                    <Mail className="h-4 w-4 text-[#F58634]" />
                     <span>ایمیل</span>
                   </dt>
                   <dd>
                     <a
                       href={`mailto:${RAYNA_CONTACT.email}`}
                       dir="ltr"
-                      className="font-semibold text-[#F5EFE4] transition-colors hover:text-[#D4A857]"
+                      className="font-semibold text-[#F4F7FB] transition-colors hover:text-[#F58634]"
                     >
                       {RAYNA_CONTACT.email}
                     </a>
@@ -569,8 +569,8 @@ export function OrderContactPage({
                 </div>
 
                 <div className="flex items-start justify-between gap-4 pt-5">
-                  <dt className="flex items-center gap-2 text-[#AFC4B9]">
-                    <Send className="h-4 w-4 text-[#D4A857]" />
+                  <dt className="flex items-center gap-2 text-[#B4C5DC]">
+                    <Send className="h-4 w-4 text-[#F58634]" />
                     <span>تلگرام</span>
                   </dt>
                   <dd>
@@ -579,7 +579,7 @@ export function OrderContactPage({
                       target="_blank"
                       rel="noopener noreferrer"
                       dir="ltr"
-                      className="font-semibold text-[#F5EFE4] transition-colors hover:text-[#D4A857]"
+                      className="font-semibold text-[#F4F7FB] transition-colors hover:text-[#F58634]"
                     >
                       {RAYNA_CONTACT.telegramHandle}
                     </a>
@@ -587,14 +587,14 @@ export function OrderContactPage({
                 </div>
 
                 <div className="pt-5">
-                  <dt className="flex items-center gap-2 text-[#AFC4B9]">
-                    <MapPin className="h-4 w-4 text-[#D4A857]" />
+                  <dt className="flex items-center gap-2 text-[#B4C5DC]">
+                    <MapPin className="h-4 w-4 text-[#F58634]" />
                     <span>نشانی دفتر</span>
                   </dt>
-                  <dd className="mt-2 leading-relaxed text-[#F5EFE4]">
+                  <dd className="mt-2 leading-relaxed text-[#F4F7FB]">
                     {RAYNA_CONTACT.address}
                   </dd>
-                  <p className="mt-2 text-xs text-[#AFC4B9]">
+                  <p className="mt-2 text-xs text-[#B4C5DC]">
                     ساعات پاسخ‌گویی: {RAYNA_CONTACT.workingHours}
                   </p>
                 </div>

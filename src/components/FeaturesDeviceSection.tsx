@@ -31,69 +31,69 @@ export function FeaturesDeviceSection() {
   return (
     <section
       id="features"
-      className="border-t border-[#D4A857]/10 bg-[#0C241B] py-20 sm:py-24 lg:py-28"
+      className="border-t border-[#B4C5DC]/12 bg-[#142B4A] py-20 sm:py-24 lg:py-28"
     >
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-14">
           {/* Right Column (RTL): Headline and structured capabilities list */}
           <div className="text-right lg:col-span-6">
-            <h2 className="text-[clamp(1.75rem,3vw,2.6rem)] font-extrabold leading-[1.32] text-[#F5EFE4]">
+            <h2 className="text-[clamp(1.75rem,3vw,2.6rem)] font-extrabold leading-[1.32] text-[#F4F7FB]">
               طراحی زیبا؛ همراه با قابلیت‌های کاربردی
             </h2>
 
-            <div className="mt-8 space-y-6 text-[#F5EFE4]/90">
+            <div className="mt-8 space-y-6 text-[#F4F7FB]/90">
               <div className="space-y-2.5 text-base leading-relaxed sm:text-[17px]">
-                <p className="font-semibold text-[#F5EFE4]">
+                <p className="font-semibold text-[#F4F7FB]">
                   بدنه از جنس چوب مرغوب و خوش‌تراش
                 </p>
-                <p className="font-semibold text-[#F5EFE4]">
+                <p className="font-semibold text-[#F4F7FB]">
                   طراحی مینیمال و چشم‌نواز
                 </p>
               </div>
 
-              <div className="border-t border-[#D4A857]/15 pt-5">
-                <h3 className="text-base font-bold text-[#D4A857]">
+              <div className="border-t border-[#B4C5DC]/15 pt-5">
+                <h3 className="text-base font-bold text-[#F58634]">
                   دارای اطلاعات بروز از:
                 </h3>
-                <ul className="mt-3.5 grid grid-cols-1 gap-2.5 text-[15px] text-[#AFC4B9] sm:grid-cols-2">
+                <ul className="mt-3.5 grid grid-cols-1 gap-2.5 text-[15px] text-[#B4C5DC] sm:grid-cols-2">
                   <li className="flex items-center gap-2.5">
-                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#C49A6C]" aria-hidden="true" />
+                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#F58634]" aria-hidden="true" />
                     <span>قیمت طلا و سکه</span>
                   </li>
                   <li className="flex items-center gap-2.5">
-                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#C49A6C]" aria-hidden="true" />
+                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#F58634]" aria-hidden="true" />
                     <span>قیمت ارزهای رایج</span>
                   </li>
                   <li className="flex items-center gap-2.5">
-                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#C49A6C]" aria-hidden="true" />
+                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#F58634]" aria-hidden="true" />
                     <span>قیمت ارزهای دیجیتال</span>
                   </li>
                   <li className="flex items-center gap-2.5">
-                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#C49A6C]" aria-hidden="true" />
+                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#F58634]" aria-hidden="true" />
                     <span>وضعیت آب و هوا</span>
                   </li>
                   <li className="flex items-center gap-2.5">
-                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#C49A6C]" aria-hidden="true" />
+                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#F58634]" aria-hidden="true" />
                     <span>و...</span>
                   </li>
                 </ul>
               </div>
 
-              <div className="border-t border-[#D4A857]/15 pt-5">
-                <h3 className="text-base font-bold text-[#D4A857]">
+              <div className="border-t border-[#B4C5DC]/15 pt-5">
+                <h3 className="text-base font-bold text-[#F58634]">
                   و قابلیت‌های دیگر مانند:
                 </h3>
-                <ul className="mt-3.5 flex flex-wrap gap-x-8 gap-y-2.5 text-[15px] text-[#AFC4B9]">
+                <ul className="mt-3.5 flex flex-wrap gap-x-8 gap-y-2.5 text-[15px] text-[#B4C5DC]">
                   <li className="flex items-center gap-2.5">
-                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#C49A6C]" aria-hidden="true" />
+                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#F58634]" aria-hidden="true" />
                     <span>چراغ خواب</span>
                   </li>
                   <li className="flex items-center gap-2.5">
-                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#C49A6C]" aria-hidden="true" />
+                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#F58634]" aria-hidden="true" />
                     <span>ساعت</span>
                   </li>
                   <li className="flex items-center gap-2.5">
-                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#C49A6C]" aria-hidden="true" />
+                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#F58634]" aria-hidden="true" />
                     <span>فال</span>
                   </li>
                 </ul>
@@ -110,9 +110,9 @@ export function FeaturesDeviceSection() {
             <div className="mx-auto w-full max-w-xl">
               {/* Outer cuboid wooden casing (light brown frame matching real Rayna geometry) */}
               <div className="rayna-wood-frame relative rounded-[24px] p-4 sm:p-5">
-                {/* Inner recessed matte black screen bezel */}
-                <div className="relative overflow-hidden rounded-[14px] border-2 border-[#3C2814]/80 bg-[#050C09] shadow-inner">
-                  <div className="relative aspect-[4/3] w-full overflow-hidden">
+                {/* Inner recessed matte dark screen bezel */}
+                <div className="relative overflow-hidden rounded-[14px] border-2 border-[#3C2814]/80 bg-[#081220] shadow-inner">
+                  <div className="relative aspect-[16/10] w-full overflow-hidden">
                     <AnimatePresence initial={false} mode="popLayout">
                       <motion.div
                         key={currentSlide.id}
@@ -160,20 +160,20 @@ export function FeaturesDeviceSection() {
                       animate={{ x: 0, opacity: 1 }}
                       exit={{ x: 32, opacity: 0 }}
                       transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
-                      className="text-base font-bold text-[#F5EFE4] sm:text-lg"
+                      className="text-base font-bold text-[#F4F7FB] sm:text-lg"
                     >
                       {currentSlide.title}
                     </motion.p>
                   </AnimatePresence>
                 </div>
 
-                {/* Calm manual controls & slide indicators */}
+                {/* Calm manual controls & slide indicators (preserved intact) */}
                 <div className="flex items-center gap-4">
                   <button
                     type="button"
                     onClick={handlePrev}
                     aria-label="صفحه قبلی دستگاه"
-                    className="cursor-pointer inline-flex h-10 w-10 items-center justify-center rounded-lg border border-[#D4A857]/25 bg-[#122D22] text-[#F5EFE4] transition-colors duration-200 hover:border-[#D4A857] hover:text-[#D4A857] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A857]"
+                    className="cursor-pointer inline-flex h-10 w-10 items-center justify-center rounded-lg border border-[#B4C5DC]/25 bg-[#19365C] text-[#F4F7FB] transition-colors duration-200 hover:border-[#F58634] hover:text-[#F58634] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F58634]"
                   >
                     <ChevronRight className="h-4 w-4" />
                   </button>
@@ -189,8 +189,8 @@ export function FeaturesDeviceSection() {
                         onClick={() => setActiveIndex(idx)}
                         className={`cursor-pointer h-2 rounded-full transition-all duration-300 ${
                           idx === activeIndex
-                            ? 'w-7 bg-[#C49A6C]'
-                            : 'w-2 bg-[#AFC4B9]/35 hover:bg-[#AFC4B9]/70'
+                            ? 'w-7 bg-[#F58634]'
+                            : 'w-2 bg-[#B4C5DC]/35 hover:bg-[#B4C5DC]/70'
                         }`}
                       />
                     ))}
@@ -200,7 +200,7 @@ export function FeaturesDeviceSection() {
                     type="button"
                     onClick={handleNext}
                     aria-label="صفحه بعدی دستگاه"
-                    className="cursor-pointer inline-flex h-10 w-10 items-center justify-center rounded-lg border border-[#D4A857]/25 bg-[#122D22] text-[#F5EFE4] transition-colors duration-200 hover:border-[#D4A857] hover:text-[#D4A857] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A857]"
+                    className="cursor-pointer inline-flex h-10 w-10 items-center justify-center rounded-lg border border-[#B4C5DC]/25 bg-[#19365C] text-[#F4F7FB] transition-colors duration-200 hover:border-[#F58634] hover:text-[#F58634] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F58634]"
                   >
                     <ChevronLeft className="h-4 w-4" />
                   </button>
@@ -209,7 +209,7 @@ export function FeaturesDeviceSection() {
                     type="button"
                     onClick={() => setIsPaused((p) => !p)}
                     aria-label={isPaused ? 'ادامه پخش خودکار اسلایدر' : 'توقف موقت اسلایدر'}
-                    className="cursor-pointer inline-flex h-10 w-10 items-center justify-center rounded-lg border border-[#D4A857]/20 bg-[#122D22]/70 text-[#AFC4B9] transition-colors duration-200 hover:border-[#D4A857]/60 hover:text-[#F5EFE4] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A857]"
+                    className="cursor-pointer inline-flex h-10 w-10 items-center justify-center rounded-lg border border-[#B4C5DC]/20 bg-[#19365C]/75 text-[#B4C5DC] transition-colors duration-200 hover:border-[#F58634]/70 hover:text-[#F4F7FB] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F58634]"
                   >
                     {isPaused ? <Play className="h-4 w-4" /> : <Pause className="h-4 w-4" />}
                   </button>

@@ -70,7 +70,7 @@ export default function App() {
   }, []);
 
   return (
-    <div dir="rtl" className="min-h-screen bg-[#071912] text-[#F5EFE4]">
+    <div dir="rtl" className="min-h-screen bg-[#0E2038] text-[#F4F7FB]">
       <Navbar
         activeView={activeView}
         onNavigateLanding={navigateToLanding}

@@ -5,11 +5,11 @@ export function OccasionsSection() {
   return (
     <section
       id="occasions"
-      className="border-t border-[#D4A857]/10 bg-[#0C241B] py-20 sm:py-24 lg:py-28"
+      className="border-t border-[#B4C5DC]/12 bg-[#142B4A] py-20 sm:py-24 lg:py-28"
     >
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <div className="text-right">
-          <h2 className="text-[clamp(1.75rem,3vw,2.6rem)] font-extrabold leading-[1.32] text-[#F5EFE4]">
+          <h2 className="text-[clamp(1.75rem,3vw,2.6rem)] font-extrabold leading-[1.32] text-[#F4F7FB]">
             هدیه‌ای برای لحظات به‌یادماندنی
           </h2>
         </div>
@@ -19,7 +19,7 @@ export function OccasionsSection() {
           {OCCASIONS_LIST.map((occasion) => (
             <article
               key={occasion.id}
-              className="group relative overflow-hidden rounded-2xl border border-[#D4A857]/16 bg-[#122D22]"
+              className="group relative overflow-hidden rounded-2xl border border-[#B4C5DC]/18 bg-[#19365C]"
             >
               <div className="aspect-[4/3] w-full overflow-hidden">
                 <RaynaImage
@@ -33,14 +33,14 @@ export function OccasionsSection() {
               {/* Measured bottom contrast scrim for >= 4.5:1 text legibility */}
               <div
                 aria-hidden="true"
-                className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#06140E]/92 via-[#06140E]/35 to-transparent"
+                className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#091526]/92 via-[#091526]/38 to-transparent"
               />
 
               <div className="absolute inset-x-0 bottom-0 p-6 text-right sm:p-7">
-                <h3 className="text-xl font-bold text-[#F5EFE4] sm:text-2xl">
+                <h3 className="text-xl font-bold text-[#F4F7FB] sm:text-2xl">
                   {occasion.title}
                 </h3>
-                <p className="mt-1.5 text-sm leading-relaxed text-[#D7E3DC]">
+                <p className="mt-1.5 text-sm leading-relaxed text-[#D7E3F1]">
                   {occasion.description}
                 </p>
               </div>

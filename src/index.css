@@ -2,14 +2,14 @@
 
 @theme {
   --font-sans: "Vazirmatn", ui-sans-serif, system-ui, -apple-system, sans-serif;
-  --color-forest-deep: #071912;
-  --color-forest-mid: #0c241b;
-  --color-forest-soft: #112e23;
-  --color-forest-surface: #15382b;
-  --color-gold: #d4a857;
-  --color-gold-hover: #e2ba6f;
-  --color-cream: #f5efe4;
-  --color-muted: #afc4b9;
+  --color-navy-deep: #0e2038;
+  --color-navy-mid: #142b4a;
+  --color-navy-brand: #19365c;
+  --color-navy-surface: #20426e;
+  --color-brand-orange: #f58634;
+  --color-brand-orange-hover: #ff9a4d;
+  --color-text-light: #f4f7fb;
+  --color-text-muted: #b4c5dc;
   --color-wood-light: #c49a6c;
   --color-wood-mid: #a67a4c;
   --color-wood-dark: #7d5832;
@@ -18,8 +18,8 @@
 @layer base {
   html {
     font-family: var(--font-sans);
-    background-color: var(--color-forest-deep);
-    color: var(--color-cream);
+    background-color: var(--color-navy-deep);
+    color: var(--color-text-light);
     scroll-behavior: smooth;
     text-rendering: optimizeLegibility;
   }

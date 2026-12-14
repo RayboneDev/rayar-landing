@@ -22,7 +22,7 @@ export function Navbar({
   };
 
   return (
-    <header className="sticky top-0 z-50 border-b border-[#D4A857]/12 bg-[#071912]/90 backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b border-[#B4C5DC]/14 bg-[#0E2038]/92 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-8 px-5 sm:px-8">
         {/* Zone 1 (Right in RTL): Single clean Rayna wordmark */}
         <button
@@ -31,7 +31,7 @@ export function Navbar({
             setMobileMenuOpen(false);
             onNavigateLanding();
           }}
-          className="cursor-pointer whitespace-nowrap shrink-0 text-2xl font-extrabold tracking-tight text-[#F5EFE4] transition-colors duration-200 hover:text-[#D4A857] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A857] focus-visible:ring-offset-2 focus-visible:ring-offset-[#071912]"
+          className="cursor-pointer whitespace-nowrap shrink-0 text-2xl font-extrabold tracking-tight text-[#F4F7FB] transition-colors duration-200 hover:text-[#F58634] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F58634] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0E2038]"
           aria-label="بازگشت به صفحه اصلی راینا"
         >
           {RAYNA_CONTACT.brandName}
@@ -40,7 +40,7 @@ export function Navbar({
         {/* Zone 2 (Center): Concise single-line navigation links */}
         <nav
           aria-label="ناوبری اصلی"
-          className="hidden md:flex items-center gap-7 text-sm font-medium text-[#AFC4B9]"
+          className="hidden md:flex items-center gap-7 text-sm font-medium text-[#B4C5DC]"
         >
           {NAV_LINKS.map((item) => (
             <a
@@ -50,7 +50,7 @@ export function Navbar({
                 e.preventDefault();
                 handleLinkClick(item.href);
               }}
-              className="whitespace-nowrap shrink-0 py-1 transition-colors duration-200 hover:text-[#F5EFE4] hover:underline hover:decoration-[#D4A857] hover:underline-offset-8 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A857] rounded-sm"
+              className="whitespace-nowrap shrink-0 py-1 transition-colors duration-200 hover:text-[#F4F7FB] hover:underline hover:decoration-[#F58634] hover:underline-offset-8 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F58634] rounded-sm"
             >
               {item.label}
             </a>
@@ -65,7 +65,7 @@ export function Navbar({
               setMobileMenuOpen(false);
               onOpenOrder();
             }}
-            className="cursor-pointer whitespace-nowrap shrink-0 rounded-lg bg-[#D4A857] px-4 py-2 text-sm font-bold text-[#07150F] transition-colors duration-200 hover:bg-[#E2BA6F] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5EFE4] focus-visible:ring-offset-2 focus-visible:ring-offset-[#071912]"
+            className="cursor-pointer whitespace-nowrap shrink-0 rounded-lg bg-[#F58634] px-4 py-2 text-sm font-bold text-[#0A1729] transition-colors duration-200 hover:bg-[#FF9A4D] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F4F7FB] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0E2038]"
           >
             {activeView === 'order' ? 'فرم سفارش فعال' : 'سفارش بدهید'}
           </button>
@@ -73,7 +73,7 @@ export function Navbar({
           <button
             type="button"
             onClick={() => setMobileMenuOpen((prev) => !prev)}
-            className="inline-flex md:hidden h-10 w-10 items-center justify-center rounded-lg border border-[#D4A857]/25 text-[#F5EFE4] transition-colors hover:bg-[#112E23] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A857]"
+            className="inline-flex md:hidden h-10 w-10 items-center justify-center rounded-lg border border-[#B4C5DC]/25 text-[#F4F7FB] transition-colors hover:bg-[#19365C] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F58634]"
             aria-label={mobileMenuOpen ? 'بستن منو' : 'باز کردن منو'}
             aria-expanded={mobileMenuOpen}
           >
@@ -86,7 +86,7 @@ export function Navbar({
       {mobileMenuOpen && (
         <nav
           aria-label="منوی موبایل"
-          className="border-t border-[#D4A857]/12 bg-[#0A2018] px-5 py-4 md:hidden"
+          className="border-t border-[#B4C5DC]/14 bg-[#142B4A] px-5 py-4 md:hidden"
         >
           <div className="flex flex-col gap-2">
             {NAV_LINKS.map((item) => (
@@ -97,7 +97,7 @@ export function Navbar({
                   e.preventDefault();
                   handleLinkClick(item.href);
                 }}
-                className="rounded-lg px-3 py-2.5 text-sm font-medium text-[#F5EFE4] transition-colors hover:bg-[#15382B]"
+                className="rounded-lg px-3 py-2.5 text-sm font-medium text-[#F4F7FB] transition-colors hover:bg-[#19365C]"
               >
                 {item.label}
               </a>

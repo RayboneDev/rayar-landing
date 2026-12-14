@@ -60,12 +60,6 @@ export const RAYNA_IMAGES = {
 
 export const HERO_SLIDES: ImageSlide[] = [
   {
-    id: 'hero-1',
-    src: RAYNA_IMAGES.img6,
-    alt: 'تعامل لمسی با نمایشگر گجت رومیزی چوبی راینا با نمودار قیمت رمزارز',
-    title: 'میکروفون و شارژ با تایپ سی',
-  },
-  {
     id: 'hero-2',
     src: RAYNA_IMAGES.img7,
     alt: 'گجت رومیزی راینا روی میز کار همراه با نمایش ساعت و وضعیت آب و هوا',
